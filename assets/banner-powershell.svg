@@ -85,7 +85,7 @@
     <text x="474" y="240" fill="#7fb4ff">PS&gt; <tspan fill="#ffff60">Get-Langages</tspan></text>
   </g>
   <g class="late m" style="animation-delay:4.23s" font-size="15" fill="#eeedf0">
-    <text x="474" y="268">JavaScript · TypeScript · React</text>
+    <text x="474" y="268">HTML · CSS · JavaScript</text>
     <text x="474" y="292">Python · PHP · SQL · <tspan fill="#F74C00" font-weight="700">Rust</tspan></text>
   </g>
   <g class="late m" style="animation-delay:4.63s" font-size="16">
