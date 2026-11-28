@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-label="Fenêtre PowerShell affichant une fleur de lys en ASCII et le pseudo !kovaa">
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE58A"/>
+      <stop offset="55%" stop-color="#F5C542"/>
+      <stop offset="100%" stop-color="#C9922B"/>
+    </linearGradient>
+    <clipPath id="cmd"><rect class="type" x="0" y="80" height="30" width="0"/></clipPath>
+  </defs>
+  <style>
+    .m { font-family: Consolas, 'Cascadia Mono', 'Lucida Console', 'DejaVu Sans Mono', monospace; white-space: pre; }
+    .type { animation: type 1.4s steps(26) .4s forwards; }
+    .row { opacity: 0; animation: in .25s ease-out forwards; }
+    .late { opacity: 0; animation: in .5s ease-out forwards; }
+    .art { animation: pulse 3.5s ease-in-out 3.5s infinite; }
+    .cur { animation: blink 1s steps(1) infinite; }
+    .scan { animation: scan 6s linear infinite; }
+    @keyframes type { to { width: 900px; } }
+    @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .82; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes scan { from { transform: translateY(-40px); } to { transform: translateY(440px); } }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .row, .late { opacity: 1; }
+      .type { width: 900px; }
+    }
+  </style>
+
+  <!-- fenêtre -->
+  <rect x=".5" y=".5" width="899" height="439" rx="10" fill="#012456" stroke="#3a4a6b"/>
+  <path d="M10 .5 H890 Q899.5 .5 899.5 10 V36 H.5 V10 Q.5 .5 10 .5 Z" fill="#1f1f1f"/>
+  <rect x="10" y="6" width="215" height="30" rx="6" fill="#012456"/>
+  <g transform="translate(22 13)">
+    <rect width="16" height="16" rx="3" fill="#2671be"/>
+    <path d="M4 4 L9 8 L4 12" stroke="#fff" stroke-width="1.8" fill="none"/>
+    <path d="M9 12.5 H13" stroke="#fff" stroke-width="1.6"/>
+  </g>
+  <text x="46" y="26" class="m" font-size="13" fill="#e6e6e6">Windows PowerShell</text>
+  <text x="203" y="26" class="m" font-size="13" fill="#9aa">×</text>
+  <text x="240" y="27" class="m" font-size="18" fill="#9aa">+</text>
+  <g stroke="#cfcfcf" stroke-width="1.2" fill="none">
+    <path d="M772 19 H784"/>
+    <rect x="818" y="13" width="11" height="11"/>
+    <path d="M862 13 L873 24 M873 13 L862 24"/>
+  </g>
+
+  <!-- commande tapée -->
+  <g clip-path="url(#cmd)">
+    <text x="22" y="99" class="m" font-size="16" fill="#eeedf0">PS C:\Users\kovaa&gt; <tspan fill="#ffff60">.\fleur-de-lys.ps1</tspan></text>
+  </g>
+
+  <!-- fleur de lys -->
+  <g class="art m" font-size="15" fill="url(#gold)" filter="url(#glow)">
+    <text class="row" style="animation-delay:2.00s" x="70" y="118.0" xml:space="preserve">               ▄               </text>
+    <text class="row" style="animation-delay:2.07s" x="70" y="133.5" xml:space="preserve">              ▄█▄              </text>
+    <text class="row" style="animation-delay:2.14s" x="70" y="149.0" xml:space="preserve">             ▐███▌             </text>
+    <text class="row" style="animation-delay:2.21s" x="70" y="164.5" xml:space="preserve">             █████             </text>
+    <text class="row" style="animation-delay:2.28s" x="70" y="180.0" xml:space="preserve">            ▐█████▌            </text>
+    <text class="row" style="animation-delay:2.35s" x="70" y="195.5" xml:space="preserve">    ▄▄▄▄    ███████    ▄▄▄▄    </text>
+    <text class="row" style="animation-delay:2.42s" x="70" y="211.0" xml:space="preserve">  ▄██▀▀██▄  ███████  ▄██▀▀██▄  </text>
+    <text class="row" style="animation-delay:2.49s" x="70" y="226.5" xml:space="preserve"> ██▀     ▀█▄▐█████▌▄█▀     ▀██ </text>
+    <text class="row" style="animation-delay:2.56s" x="70" y="242.0" xml:space="preserve">▐█▌        ▀███████▀        ▐█▌</text>
+    <text class="row" style="animation-delay:2.63s" x="70" y="257.5" xml:space="preserve">▐█▌   ▄▄    ▀█████▀    ▄▄   ▐█▌</text>
+    <text class="row" style="animation-delay:2.70s" x="70" y="273.0" xml:space="preserve"> ██▄ ▀▀██▄   ▐███▌   ▄██▀▀ ▄██ </text>
+    <text class="row" style="animation-delay:2.77s" x="70" y="288.5" xml:space="preserve">  ▀▀    ▀██▄ ▐███▌ ▄██▀    ▀▀  </text>
+    <text class="row" style="animation-delay:2.84s" x="70" y="304.0" xml:space="preserve">          ▀███▄█▄███▀          </text>
+    <text class="row" style="animation-delay:2.91s" x="70" y="319.5" xml:space="preserve">   ▄▄▄▄▄▄▄▄▄▄▄███▄▄▄▄▄▄▄▄▄▄▄   </text>
+    <text class="row" style="animation-delay:2.98s" x="70" y="335.0" xml:space="preserve">   ▀▀▀▀▀▀▀▀▀▀▀███▀▀▀▀▀▀▀▀▀▀▀   </text>
+    <text class="row" style="animation-delay:3.05s" x="70" y="350.5" xml:space="preserve">         ▄███▀▐█▌▀███▄         </text>
+    <text class="row" style="animation-delay:3.12s" x="70" y="366.0" xml:space="preserve">       ▄██▀   ▐█▌   ▀██▄       </text>
+    <text class="row" style="animation-delay:3.19s" x="70" y="381.5" xml:space="preserve">      ▀▀▀      █      ▀▀▀      </text>
+    <text class="row" style="animation-delay:3.26s" x="70" y="397.0" xml:space="preserve">               ▀               </text>
+  </g>
+
+  <!-- pseudo -->
+  <g class="late m" style="animation-delay:3.53s">
+    <text x="470" y="200" font-size="78" font-weight="700" fill="#ffffff" filter="url(#glow)"><tspan fill="#F5C542">!</tspan>kovaa</text>
+  </g>
+  <g class="late m" style="animation-delay:3.88s" font-size="15">
+    <text x="474" y="240" fill="#7fb4ff">PS&gt; <tspan fill="#ffff60">Get-Langages</tspan></text>
+  </g>
+  <g class="late m" style="animation-delay:4.23s" font-size="15" fill="#eeedf0">
+    <text x="474" y="268">JavaScript · TypeScript · React</text>
+    <text x="474" y="292">Python · PHP · SQL · <tspan fill="#F74C00" font-weight="700">Rust</tspan></text>
+  </g>
+  <g class="late m" style="animation-delay:4.63s" font-size="16">
+    <text x="22" y="416" fill="#eeedf0">PS C:\Users\kovaa&gt; <tspan class="cur" fill="#eeedf0">█</tspan></text>
+  </g>
+
+  <!-- ligne de balayage CRT -->
+  <rect class="scan" x="1" y="0" width="898" height="40" fill="#ffffff" opacity=".025"/>
+</svg>
