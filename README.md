@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-powershell.svg" alt="!kovaa" width="100%" />
+  <img src="./assets/banner-cmd.svg" alt="!kovaa" width="100%" />
 </p>
 
 <br>
